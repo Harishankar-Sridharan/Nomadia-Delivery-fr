@@ -77,6 +77,7 @@
   * [Gérer les livraisons](simulation/simulation-deliveries.md)
     * [Optimiser les livraisons](simulation/simulation-deliveries-optimize.md)
       * [Configurer les paramètres d’optimisation](simulation/simulation-optimization-settings.md)
+      * [Améliorations des contraintes de planification](simulation/planning-constraint-enhancements.md)
     * [Ordonnancer un seul itinéraire](simulation/simulation-deliveries-single-route-ordering.md)
     * [Affecter des livraisons à un itinéraire](simulation/simulation-deliveries-assign.md)
     * [Désaffecter des livraisons](simulation/simulation-deliveries-unassign.md)

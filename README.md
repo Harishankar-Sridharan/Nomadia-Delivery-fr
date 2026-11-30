@@ -127,6 +127,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Collecter des données de tournée comme la plaque d’immatriculation | [Champs personnalisés des tournées](routes/route-custom-fields.md) |
 | Voir les tournées avec nuitée sur une seule ligne dans la vue Gantt | [Vue unifiée des tournées sur plusieurs jours](routes/unified-multi-day-route-view.md) |
 | Transférer des missions entre agences sur une tournée | [Gestion des missions navette](routes/shuttle-mission-management.md) |
+| Planifier les tournées de nuit et les vrais points de départ des chauffeurs | [Améliorations des contraintes de planification](simulation/planning-constraint-enhancements.md) |
 | Voir les nouveautés | [Version d’automne 2026](fall-release-2026/fall-release-2026.md) |
 | Trouver une rubrique par son nom | [Trouver une rubrique (A–Z)](reference/find-a-topic.md) |
 | Comprendre un terme | [Glossaire](reference/glossary.md) |
