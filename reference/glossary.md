@@ -66,6 +66,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Tableau de bord personnalisé** | Un tableau de bord d’indicateurs que vous construisez et personnalisez. Voir [Tableaux de bord personnalisés](../custom-dashboards.md). |
 | **Ticket** | Une demande ouverte au sujet d’une mission ou d’un colis entre donneurs d’ordres et transporteurs. Voir [Gérer les tickets](../manage-tickets/README.md). |
 | **Tournée (itinéraire)** | La liste ordonnée des arrêts qu’un livreur effectue avec un véhicule. Voir [Itinéraires](../routes/README.md). |
+| **Tournée sur plusieurs jours** | Une tournée qui s’étend sur plusieurs jours, avec des périodes de repos de nuit entre les jours. La vue Gantt peut l’afficher sur une seule ligne continue. Voir [Vue unifiée des tournées sur plusieurs jours](../routes/unified-multi-day-route-view.md). |
 | **Transporteur** | Le transporteur qui utilise Nomadia Delivery pour planifier et effectuer les missions de ses donneurs d’ordres. Voir [Introduction](../README.md). |
 | **Type de conteneur** | Le type de conteneur, avec les règles d’héritage du statut, des attributs et des documents entre missions parentes et enfants. Voir [Modifier un type de conteneur](../manage-container-types/edit-a-container-type.md). |
 | **Type de mission** | Le type de la mission, comme la livraison, la collecte, la visite ou le drop shipping. Voir [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md). |

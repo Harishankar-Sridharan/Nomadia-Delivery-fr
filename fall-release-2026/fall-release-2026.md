@@ -48,3 +48,4 @@ Le correctif de novembre 2026 ajoute les fonctionnalités suivantes.
 | N° | Section | Navigation |
 | -- | ------- | ---------- |
 | 1  | Itinéraires | [Itinéraires > Champs personnalisés des tournées](../routes/route-custom-fields.md) |
+| 2  | Itinéraires | [Itinéraires > Vue unifiée des tournées sur plusieurs jours](../routes/unified-multi-day-route-view.md) |

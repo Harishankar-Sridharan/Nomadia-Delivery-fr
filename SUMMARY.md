@@ -69,6 +69,7 @@
   * [Terminer l’itinéraire](routes/finishtheroute.md)
   * [Vue tableau](routes/tableview.md)
   * [Vue Gantt](routes/ganttview.md)
+  * [Vue unifiée des tournées sur plusieurs jours](routes/unified-multi-day-route-view.md)
   * [Éditeur d’itinéraire](routes/routeeditor.md)
   * [Champs personnalisés des tournées](routes/route-custom-fields.md)
 * [Simulation](simulation/simulation.md)

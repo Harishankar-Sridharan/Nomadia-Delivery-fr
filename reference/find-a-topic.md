@@ -318,6 +318,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Visite – Un nouveau type de mission](../missions/visit-a-new-mission-type.md) | Missions | Les missions Visit constituent une nouvelle catégorie de tâches opérationnelles qui permettent aux transporteurs de planifier des visites chez les clients sans avoir à gérer les enlèvements ou les livraisons de colis. |
 | [Vue Gantt](../routes/ganttview.md) | Itinéraires | La vue Gantt affiche les informations complètes des itinéraires dans Nomadia Delivery. |
 | [Vue tableau](../routes/tableview.md) | Itinéraires | La fonctionnalité de vue tableau offre un affichage tabulaire structuré pour gérer les informations d’itinéraire dans Nomadia Delivery. |
+| [Vue unifiée des tournées sur plusieurs jours](../routes/unified-multi-day-route-view.md) | Itinéraires | Affichez chaque tournée avec nuitée sur une seule ligne continue dans la vue Gantt, avec ses périodes de repos. |
 
 ## W
 
