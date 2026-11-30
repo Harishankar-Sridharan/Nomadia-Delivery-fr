@@ -42,6 +42,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Logistique inverse** | Le flux des marchandises qui reviennent du client. Voir [Logistique inverse](../case-studies/reverse-logistics.md). |
 | **Mission** | Un flux logistique de marchandises d’un point d’origine vers une destination, comme un colis ou une palette. Voir [Missions](../missions/README.md). |
 | **Mission à étapes multiples** | Une mission suivie à travers plusieurs hubs et agences, de la collecte du first mile à la livraison du last mile. Voir [Missions à étapes multiples](../case-studies/multi-leg-missions.md). |
+| **Mission navette** | Une mission qui circule sur une tournée uniquement pour être transférée vers une autre agence, et qui n’est pas livrée sur cette tournée. Voir [Gestion des missions navette](../routes/shuttle-mission-management.md). |
 | **Mode Sans Itinéraire** | Un mode de travail centré sur la gestion et la traçabilité des missions, sans optimisation des tournées. Voir [Mode Sans Itinéraire](../case-studies/mode-sans-itineraire/README.md). |
 | **Modèle de document** | Un modèle Word utilisé pour générer des documents, comme les feuilles de route, les étiquettes et les extraits de mission. Voir [Gérer les modèles de documents](../manage-document-templates/README.md). |
 | **Modification en masse** | Une modification appliquée à plusieurs missions à la fois. Voir [Modifier en masse les données de mission](../missions/bulk-edit-mission-data.md). |
