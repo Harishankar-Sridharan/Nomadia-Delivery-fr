@@ -51,3 +51,4 @@ Le correctif de novembre 2026 ajoute les fonctionnalités suivantes.
 | 2  | Itinéraires | [Itinéraires > Vue unifiée des tournées sur plusieurs jours](../routes/unified-multi-day-route-view.md) |
 | 3  | Itinéraires | [Itinéraires > Gestion des missions navette](../routes/shuttle-mission-management.md) |
 | 4  | Simulation | [Simulation > Gérer les livraisons > Optimiser les livraisons > Améliorations des contraintes de planification](../simulation/planning-constraint-enhancements.md) |
+| 5  | Gérer les flottes de véhicules | [Gérer les flottes de véhicules > Rechargements et dépôt avancé](../manage-vehicle-fleets/reloads-and-forward-depot.md) |

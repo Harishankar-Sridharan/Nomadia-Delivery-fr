@@ -184,6 +184,7 @@
   * [Gérer les véhicules d’une flotte](manage-vehicle-fleets/manage-vehicles-in-a-fleet.md)
   * [Personnaliser les contraintes](manage-vehicle-fleets/customize-the-constraints.md)
   * [Lieu de pause déjeuner du chauffeur](manage-vehicle-fleets/driver-lunch-location.md)
+  * [Rechargements et dépôt avancé](manage-vehicle-fleets/reloads-and-forward-depot.md)
 * [Portail de réservation](booking-portal/README.md)
   * [Créneaux de réservation](booking-portal/booking-slots/README.md)
     * [Configurer le portail](booking-portal/booking-slots/configure-the-portal.md)

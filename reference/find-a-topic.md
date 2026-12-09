@@ -267,6 +267,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | Rubrique | Section | Ce qu’elle vous permet de faire |
 | -------- | ------- | ------------------------------- |
 | [Réaffecter les zones manuellement](../case-studies/reassign-zones-manually.md) | Études de cas | La réaffectation manuelle de zone vous permet de déplacer des missions vers une nouvelle configuration territoriale selon vos propres conditions. |
+| [Rechargements et dépôt avancé](../manage-vehicle-fleets/reloads-and-forward-depot.md) | Gérer les flottes de véhicules | Créez un dépôt avancé proche de la zone de livraison et faites-en le point de départ des tournées d’une équipe ou d’un véhicule. |
 | [Rechercher une mission](../missions/understanding-the-missions-page/search-for-a-mission.md) | Missions | Recherchez une mission sur la page Missions à l’aide de l’un des différents champs. |
 | [Recommandations de documents](../manage-document-library/document-recommendations.md) | Gérer la bibliothèque de documents | La fonctionnalité de recommandations de documents garantit que tous les documents requis sont disponibles pour chaque expédition internationale. |
 | [Regroupement de champs personnalisés](../missions/custom-fields/grouping-custom-field.md) | Missions | Vous pouvez regrouper des champs personnalisés dans le formulaire de création de mission à l’aide d’un nom de groupe. |

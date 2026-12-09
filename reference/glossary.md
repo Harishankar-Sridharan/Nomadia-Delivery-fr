@@ -25,6 +25,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Cross-docking** | Un flux de missions où les marchandises transitent par un hub intermédiaire entre le middle mile et le last mile. Voir [Missions de cross-docking](../missions/cross-docking-missions.md). |
 | **Démarrer à la première visite** | Une option de ressource ou d’équipe qui fait démarrer la tournée à la première visite au lieu de l’adresse de départ. Voir [Améliorations des contraintes de planification](../simulation/planning-constraint-enhancements.md). |
 | **Dépôt** | Le bâtiment où les tournées commencent et se terminent, et où les marchandises sont stockées. Voir [Gérer les dépôts / bâtiments](../case-studies/mode-sans-itineraire/gerer-les-depots-batiments.md). |
+| **Dépôt avancé** | Un dépôt proche de la zone de livraison, où les marchandises attendent le chauffeur pour que la tournée démarre à côté du premier arrêt. Voir [Rechargements et dépôt avancé](../manage-vehicle-fleets/reloads-and-forward-depot.md). |
 | **Donneur d’ordres** | Le client qui commande les missions au transporteur. Voir [Sous-traitants](../contractors/README.md). |
 | **Drop shipping** | Une mission livrée directement du fournisseur au client final, sans repasser par l’agence. Voir [Missions de drop shipping](../missions/drop-shipping-missions.md). |
 | **eCMR** | La lettre de voiture électronique, l’équivalent numérique de la lettre de voiture CMR papier utilisée dans le transport routier. Voir [Accès à eCMR](../manage-document-templates/accessing-ecmr.md). |
@@ -56,6 +57,7 @@ Les termes sont classés par ordre alphabétique. Chaque définition renvoie à 
 | **Profil utilisateur** | Un ensemble de droits d’accès partagé par plusieurs utilisateurs. Voir [Gérer le profil utilisateur](../manage-users/manage-user-profile.md). |
 | **PUDO** | Un point de retrait et de dépôt où les colis peuvent être laissés lorsque le client est absent. Voir [Configuration PUDO](../case-studies/pudo-configuration/README.md). |
 | **Réception** | Le contrôle des conteneurs reçus du terrain. Voir [Gestion des réceptions](../contractors/receptionmanagement.md). |
+| **Rechargement/Déchargement** | Un réglage du véhicule qui autorise ou interdit au véhicule de recharger au dépôt pendant une tournée. Voir [Rechargements et dépôt avancé](../manage-vehicle-fleets/reloads-and-forward-depot.md). |
 | **Retour au donneur d’ordres** | La création des missions de retour pour les colis qui n’ont pas pu être livrés. Voir [Retour au donneur d’ordres](../return-to-contractor.md). |
 | **Sectorisation** | La création automatique de secteurs de livraison équilibrés. Voir [Créer des zones postales par gestion territoriale (sectorisation)](../manage-studies-and-zones/create-postal-zones-by-territory-management-sectorization.md). |
 | **Sélection d’une plage** | La sélection d’un bloc de lignes consécutives d’un tableau par un clic puis un Maj+clic. Voir [Sélection d’une plage par Maj+clic](../missions/understanding-the-missions-page/shift-click-range-selection.md). |
