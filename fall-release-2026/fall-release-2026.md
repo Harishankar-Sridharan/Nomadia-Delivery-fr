@@ -52,3 +52,4 @@ Le correctif de novembre 2026 ajoute les fonctionnalités suivantes.
 | 3  | Itinéraires | [Itinéraires > Gestion des missions navette](../routes/shuttle-mission-management.md) |
 | 4  | Simulation | [Simulation > Gérer les livraisons > Optimiser les livraisons > Améliorations des contraintes de planification](../simulation/planning-constraint-enhancements.md) |
 | 5  | Gérer les flottes de véhicules | [Gérer les flottes de véhicules > Rechargements et dépôt avancé](../manage-vehicle-fleets/reloads-and-forward-depot.md) |
+| 6  | Gestion des alertes | [Contrôle de distance par géorepérage et congestion horaire](../geofence-distance-check-and-hourly-congestion.md) |

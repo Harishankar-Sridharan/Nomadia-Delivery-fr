@@ -129,6 +129,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Transférer des missions entre agences sur une tournée | [Gestion des missions navette](routes/shuttle-mission-management.md) |
 | Planifier les tournées de nuit et les vrais points de départ des chauffeurs | [Améliorations des contraintes de planification](simulation/planning-constraint-enhancements.md) |
 | Démarrer les tournées depuis un dépôt avancé proche de la zone de livraison | [Rechargements et dépôt avancé](manage-vehicle-fleets/reloads-and-forward-depot.md) |
+| Vérifier où les livraisons sont validées, et planifier les tournées avec des vitesses selon l’heure | [Contrôle de distance par géorepérage et congestion horaire](geofence-distance-check-and-hourly-congestion.md) |
 | Voir les nouveautés | [Version d’automne 2026](fall-release-2026/fall-release-2026.md) |
 | Trouver une rubrique par son nom | [Trouver une rubrique (A–Z)](reference/find-a-topic.md) |
 | Comprendre un terme | [Glossaire](reference/glossary.md) |
