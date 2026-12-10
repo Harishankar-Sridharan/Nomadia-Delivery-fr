@@ -14,6 +14,20 @@ La fonctionnalité Gérer les modèles de documents permet aux administrateurs e
 
 <table data-header-hidden><thead><tr><th valign="top"></th><th valign="top"></th></tr></thead><tbody><tr><td valign="top">Modèles</td><td valign="top">Variables associées</td></tr><tr><td valign="top">Feuille de route</td><td valign="top">Mission, Itinéraire</td></tr><tr><td valign="top">Feuille de chargement</td><td valign="top">Mission, Itinéraire</td></tr><tr><td valign="top">Feuille de mission</td><td valign="top">Mission</td></tr><tr><td valign="top">Feuille d’étiquettes</td><td valign="top">Mission</td></tr><tr><td valign="top">Bons de transport</td><td valign="top">Mission, Agence, Sous-traitant, Société, Véhicule, Livreur, Données personnalisées, Documents, Changements de statut</td></tr><tr><td valign="top">Rapport de visite</td><td valign="top">Commande ouverte de mission</td></tr><tr><td valign="top">Feuille de petites étiquettes</td><td valign="top">Mission</td></tr></tbody></table>
 
+## Types de mission pris en charge
+
+Les documents n’incluent pas tous les types de mission. Par exemple, la feuille de chargement ne liste que les missions de livraison d’une tournée, et aucune lettre de voiture (eCMR) n’est générée pour les missions de visite.
+
+| Document | Livraison | Collecte | Livraison et collecte chainée | Cross-docking | Visite | Course |
+| --- | --- | --- | --- | --- | --- | --- |
+| Étiquettes | Oui | Oui | Oui | Oui | Oui | Oui |
+| Extrait de mission | Oui | Oui | Oui | Oui | Oui | Oui |
+| Feuille de route | Oui | Oui | Non confirmé | Oui | Oui | Non confirmé |
+| Feuille de chargement | Oui | Non | Non confirmé | Non | Non | Non confirmé |
+| Lettre de voiture (eCMR) | Oui | Oui | Non confirmé | Oui | Non | Non confirmé |
+
+Seuls les **Modèles d’étiquette** ont un réglage **Type de mission**, qui limite un modèle à certains types de mission. Pour la matrice complète, y compris le compte-rendu de visite, le rapport de réception et le bon d’enlèvement, consultez [Prise en charge des documents par type de mission](document-support-by-mission-type.md).
+
 ## Télécharger un modèle de document
 
 1. Allez dans **Configuration**.
