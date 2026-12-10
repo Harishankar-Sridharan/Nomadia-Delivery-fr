@@ -124,6 +124,7 @@ La plateforme prend en charge la gestion de jusqu’à 500 000 Missions, avec de
 | Remonter à un niveau supérieur de l’onglet Configuration | [Navigation par fil d’Ariane dans la configuration](configuration-breadcrumb-navigation.md) |
 | Donner aux donneurs d’ordres l’accès à un ensemble d’adresses | [Groupes d’adresses pour les donneurs d’ordres](contractors/address-list-groups-for-contractors.md) |
 | Afficher les totaux d’articles sur les feuilles de chargement | [Agrégation des articles dans les feuilles de chargement](manage-document-templates/article-aggregation-in-loading-sheets.md) |
+| Vérifier quels types de mission chaque document inclut | [Prise en charge des documents par type de mission](manage-document-templates/document-support-by-mission-type.md) |
 | Collecter des données de tournée comme la plaque d’immatriculation | [Champs personnalisés des tournées](routes/route-custom-fields.md) |
 | Voir les tournées avec nuitée sur une seule ligne dans la vue Gantt | [Vue unifiée des tournées sur plusieurs jours](routes/unified-multi-day-route-view.md) |
 | Transférer des missions entre agences sur une tournée | [Gestion des missions navette](routes/shuttle-mission-management.md) |

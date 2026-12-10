@@ -256,6 +256,7 @@ Toutes les rubriques de ce guide sont classées par ordre alphabétique, avec la
 | [Pré-filtres](../missions/understanding-the-missions-page/pre-filters/README.md) | Missions | Les pré-filtres de la page Missions sont des sections dynamiques qui vous donnent des informations détaillées et contextuelles selon votre sélection ou votre interaction en cours. |
 | [Prioriser une mission](../missions/prioritizing-a-mission.md) | Missions | La priorisation permet aux utilisateurs de définir le degré d’urgence d’une mission afin de garantir qu’elle soit traitée conformément à des délais spécifiques ou à des engagements clients. |
 | [Priorité automatique via les dates de livraison](../missions/automatic-priority-via-delivery-dates.md) | Missions | Le système définit automatiquement la priorité d’une mission sur la plus élevée en fonction de ses dates d’engagement. |
+| [Prise en charge des documents par type de mission](../manage-document-templates/document-support-by-mission-type.md) | Gérer les modèles de documents | Voyez quels types de mission chaque document inclut, comme les étiquettes, les feuilles de route, les feuilles de chargement et l’eCMR. |
 
 ## Q
 
