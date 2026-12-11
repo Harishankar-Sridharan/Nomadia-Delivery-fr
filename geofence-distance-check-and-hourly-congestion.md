@@ -119,4 +119,3 @@ L’optimisation utilise ou ignore les vitesses variables, sans changer le régl
 * [Gestion des alertes](alertmanagement.md)
 * [Configurer les paramètres d’optimisation](simulation/simulation-optimization-settings.md)
 * [Gérer les flottes de véhicules](manage-vehicle-fleets/README.md)
-* [Rechargements et dépôt avancé](manage-vehicle-fleets/reloads-and-forward-depot.md)
